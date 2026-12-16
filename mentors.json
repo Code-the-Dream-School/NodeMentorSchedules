@@ -1,20 +1,5 @@
 {
-  "mentors": [
-    {
-      "name": "Ibrahim T",
-      "schedulingUrl": "https://calendly.com/taofeekibrahimope/ctd-one-on-one"
-    },
-    {
-      "name": "Jesse C",
-      "schedulingUrl": "https://calendly.com/jesse-y2k/1-1-mentor-session"
-    },
-    {
-      "name": "Vera F",
-      "schedulingUrl": "https://calendly.com/verafes/1-1-mentor-session"
-    }
-  ],
-  "groupSessionLink": [
-    "https://codethedream.slack.com/docs/T07EHJ738/F0C0VQGRLMD?focus_section_id=temp:C:DfR77e96a362a094704999e43a73"
-  ],
-  "generatedAt": "2026-12-15T05:27:03.306Z"
+  "mentors": [],
+  "groupSessionLink": "",
+  "generatedAt": "2026-12-16T01:27:15.697Z"
 }
